@@ -1,0 +1,8 @@
+db/
+incremental_db/
+simulation/
+__pycache__/
+*.qws
+*.ppm
+output_files/*
+!output_files/de0_gremio_invaders.sof
